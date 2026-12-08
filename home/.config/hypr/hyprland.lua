@@ -391,9 +391,10 @@ hl.gesture({
 
 -- Example per-device config
 -- See https://wiki.hypr.land/Configuring/Advanced-and-Cool/Devices/ for more
+-- External mouse: slower than the global -0.15 (touchpad keeps the global value)
 hl.device({
-    name = "epic-mouse-v1",
-    sensitivity = -0.5,
+    name = "wl-wlmouse-1k-receiver",
+    sensitivity = -0.9,
 })
 
 ---------------------
